@@ -1,0 +1,8 @@
+pyserial
+numpy
+matplotlib
+pandas
+scipy
+PyQt6
+pyqtgraph
+pyqtdarktheme
